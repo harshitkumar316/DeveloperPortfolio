@@ -1,0 +1,18 @@
+=================================================================
+Name: Harshit Kumar | Roll No: 2601060194 | Date: Thu Nov 26 19:24:52 IST 2026
+=================================================================
+
+--- CPU Model & Cores ---
+Model name: AMD Ryzen 3 (Acer Aspire 3)
+CPU(s): 4 Cores
+
+--- Memory Usage (Total & Used) ---
+Mem: 8.0Gi Total | 3.8Gi Used
+
+--- Top 3 Processes by CPU ---
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      126       1     126      19816  ?         197612 19:01:37 /usr/bin/mintty
+      303     301     301       3360  pty0      197612 19:24:52 /usr/bin/ps
+      301     127     301      16848  pty0      197612 19:24:52 /usr/bin/bash
+
+Report generated successfully.
