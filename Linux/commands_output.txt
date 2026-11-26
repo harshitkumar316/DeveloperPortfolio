@@ -1,0 +1,60 @@
+total 13621
+-rw-r--r-- 1 Harshit 197121       0 Sep 30 11:16 #style.css
+drwxr-xr-x 1 Harshit 197121       0 Nov 26 18:58 ./
+drwxr-xr-x 1 Harshit 197121       0 Sep 25 16:45 ../
+-rw-r--r-- 1 Harshit 197121    4913 Nov 26 19:01 .bash_history
+-rw-r--r-- 1 Harshit 197121      96 Nov 25 18:50 .gitconfig
+-rw-r--r-- 1 Harshit 197121      34 Nov 25 18:50 .gitignore
+-rw-r--r-- 1 Harshit 197121      26 Nov 18 22:02 .lesshst
+drwxr-xr-x 1 Harshit 197121       0 Sep 29 09:21 .vscode/
+drwxr-xr-x 1 Harshit 197121       0 Sep 29 09:21 .vscode-shared/
+drwxr-xr-x 1 Harshit 197121       0 Nov 25 18:50 API/
+drwxr-xr-x 1 Harshit 197121       0 Sep 25 16:26 AppData/
+lrwxrwxrwx 1 Harshit 197121      32 Sep 25 16:26 Application Data -> /c/Users/Harshit/AppData/Roaming/
+drwxr-xr-x 1 Harshit 197121       0 Sep 25 16:26 Contacts/
+lrwxrwxrwx 1 Harshit 197121      60 Sep 25 16:26 Cookies -> /c/Users/Harshit/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 Harshit 197121       0 Oct  4 13:36 Desktop/
+drwxr-xr-x 1 Harshit 197121       0 Nov 26 19:03 DeveloperPortfolio/
+drwxr-xr-x 1 Harshit 197121       0 Nov 16 13:30 Documents/
+drwxr-xr-x 1 Harshit 197121       0 Nov 24 20:44 Downloads/
+drwxr-xr-x 1 Harshit 197121       0 Sep 25 16:26 Favorites/
+drwxr-xr-x 1 Harshit 197121       0 Sep 25 16:26 Links/
+drwxr-xr-x 1 Harshit 197121       0 Nov 25 18:50 Linux/
+lrwxrwxrwx 1 Harshit 197121      30 Sep 25 16:26 Local Settings -> /c/Users/Harshit/AppData/Local/
+drwxr-xr-x 1 Harshit 197121       0 Sep 25 16:26 Music/
+lrwxrwxrwx 1 Harshit 197121      26 Sep 25 16:26 My Documents -> /c/Users/Harshit/Documents/
+-rw-r--r-- 1 Harshit 197121 8650752 Nov 25 22:08 NTUSER.DAT
+-rw-r--r-- 1 Harshit 197121   73728 Nov  3 19:39 NTUSER.DAT{ad45a0f5-0897-11f1-9f15-50312310441f}.TM.blf
+-rw-r--r-- 1 Harshit 197121    4096 Nov 25 22:08 NTUSER.DAT{ad45a0f5-0897-11f1-9f15-50312310441f}.TM.blf.cnpf
+-rw-r--r-- 1 Harshit 197121  561152 Nov  3 19:39 NTUSER.DAT{ad45a0f5-0897-11f1-9f15-50312310441f}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 Harshit 197121    4096 Nov 25 22:08 NTUSER.DAT{ad45a0f5-0897-11f1-9f15-50312310441f}.TMContainer00000000000000000001.regtrans-ms.cnpf
+-rw-r--r-- 1 Harshit 197121  561152 Nov  3 19:39 NTUSER.DAT{ad45a0f5-0897-11f1-9f15-50312310441f}.TMContainer00000000000000000002.regtrans-ms
+-rw-r--r-- 1 Harshit 197121    4096 Nov 25 22:08 NTUSER.DAT{ad45a0f5-0897-11f1-9f15-50312310441f}.TMContainer00000000000000000002.regtrans-ms.cnpf
+lrwxrwxrwx 1 Harshit 197121      68 Sep 25 16:26 NetHood -> /c/Users/Harshit/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 Harshit 197121       0 Sep 25 16:28 OneDrive/
+drwxr-xr-x 1 Harshit 197121       0 Nov 13 23:35 Pictures/
+drwxr-xr-x 1 Harshit 197121       0 Nov 25 18:50 Portfolio/
+lrwxrwxrwx 1 Harshit 197121      68 Sep 25 16:26 PrintHood -> /c/Users/Harshit/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+lrwxrwxrwx 1 Harshit 197121      57 Sep 25 16:26 Recent -> /c/Users/Harshit/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 Harshit 197121       0 Sep 25 16:26 Saved Games/
+drwxr-xr-x 1 Harshit 197121       0 Nov 25 18:50 Screenshots/
+drwxr-xr-x 1 Harshit 197121       0 Sep 25 16:45 Searches/
+lrwxrwxrwx 1 Harshit 197121      57 Sep 25 16:26 SendTo -> /c/Users/Harshit/AppData/Roaming/Microsoft/Windows/SendTo/
+drwxr-xr-x 1 Harshit 197121       0 Nov 25 18:50 ShellScripts/
+lrwxrwxrwx 1 Harshit 197121      61 Sep 25 16:26 Start Menu -> /c/Users/Harshit/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 Harshit 197121      60 Sep 25 16:26 Templates -> /c/Users/Harshit/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 Harshit 197121       0 Sep 26 19:24 Videos/
+drwxr-xr-x 1 Harshit 197121       0 Nov 13 23:23 cse103_lab/
+-rw-r--r-- 1 Harshit 197121       2 Sep 30 11:36 index.html
+-rw-r--r-- 1 Harshit 197121 1818624 Sep 25 16:26 ntuser.dat.LOG1
+-rw-r--r-- 1 Harshit 197121 2187264 Sep 25 16:26 ntuser.dat.LOG2
+-rw-r--r-- 1 Harshit 197121      20 Sep 25 16:26 ntuser.ini
+--- PROCESSES ---
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      126       1     126      19816  ?         197612 19:01:37 /usr/bin/mintty
+      127     126     127       1916  pty0      197612 19:01:37 /usr/bin/bash
+      205     127     204       8160  pty0      197612 19:04:48 /usr/bin/bash
+      204     127     204      17104  pty0      197612 19:04:48 /usr/bin/ps
+--- DISK USAGE ---
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  237G   72G  166G  31% /
